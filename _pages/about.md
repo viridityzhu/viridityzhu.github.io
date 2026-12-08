@@ -31,7 +31,10 @@ I received my Master of Computing degree from NUS, where I further developed my 
 # Publications
 
 <div class="publication_div">
-  <img src="../images/toporefine-teaser.webp" alt="A gap in the front of the input mesh (left) is closed after TopoRefine refinement (right)." width="30%">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../images/toporefine-teaser.webp">
+    <img src="../images/toporefine-teaser.gif" alt="Tankard meshes side by side. The input on the left is missing the middle of the cup wall. TopoRefine restores it on the right." width="480" height="232">
+  </picture>
   <div>
     <p><strong>
       TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation
