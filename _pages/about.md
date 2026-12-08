@@ -31,6 +31,44 @@ I received my Master of Computing degree from NUS, where I further developed my 
 # Publications
 
 <div class="publication_div">
+  <img src="../images/toporefine-teaser.webp" alt="A gap in the front of the input mesh (left) is closed after TopoRefine refinement (right)." width="30%">
+  <div>
+    <p><strong>
+      TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation
+    </strong></p>
+    <p>
+      <a href="https://seven7sun.github.io/">Dongfang Sun</a>, <a href="https://github.com/nickle-fang">Xianze Fang</a>, <a href="https://g-1nonly.github.io/">Jingnan Gao</a>, Qiyuan Feng, <strong>Jiayin Zhu</strong>, <a href="https://unoc-727.github.io/">Yunuo Chen</a>, <a href="https://scholar.google.com/citations?user=g5XimOcAAAAJ&amp;hl=zh-CN">Jiangjing Lyu</a>, <a href="https://daodaofr.github.io/">Yichao Yan</a>
+    </p>
+    <p>
+      arXiv preprint, 2026.
+    </p>
+    <p>
+      <a href="https://seven7sun.github.io/TopoRefine/">Website</a>
+       /
+      <a href="https://arxiv.org/abs/2612.05606">Paper</a>
+    </p>
+  </div>
+</div>
+
+<div class="publication_div">
+  <img src="../images/vpg-teaser.png" alt="VPG Teaser" width="30%" >
+  <div>
+    <p><strong>
+      VPG: Visual Prefix Guidance for Autoregressive Image and Video Generation
+    </strong></p>
+    <p>
+      <a href="https://lil-shake.github.io/">Xinyao Liao</a>, <a href="https://qy-h00.github.io/">Qiyuan He</a>, <a href="https://yl3800.github.io/">Yicong Li</a>, <strong>Jiayin Zhu</strong>, <a href="https://scholar.google.com/citations?user=rT3hqdcAAAAJ&hl=en">Xiaoye Qu</a>, <a href="https://www.eric-weiwei.com/">Wei Wei</a>, <a href="https://www.comp.nus.edu.sg/~ayao/">Angela Yao</a>
+    </p>
+    <p>
+      arXiv preprint, 2026.
+    </p>
+    <p>
+      <a href="https://arxiv.org/abs/2605.30317">Paper</a>
+    </p>
+  </div>
+</div>
+
+<div class="publication_div">
   <img src="https://raw.githubusercontent.com/viridityzhu/RelaxFlow/main/doc/teaser.png" alt="RelaxFlow Teaser" width="30%" >
   <div>
     <p><strong>
@@ -138,44 +176,6 @@ I received my Master of Computing degree from NUS, where I further developed my 
       <a href="https://zdzheng.xyz/files/3D_Recon.pdf">Paper</a>
        /
        <a href="https://github.com/layumi/3D-Magic-Mirror">Code</a>
-    </p>
-  </div>
-</div>
-
-<div class="publication_div">
-  <img src="../images/toporefine-teaser.webp" alt="A gap in the front of the input mesh (left) is closed after TopoRefine refinement (right)." width="30%">
-  <div>
-    <p><strong>
-      TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation
-    </strong></p>
-    <p>
-      <a href="https://seven7sun.github.io/">Dongfang Sun</a>, <a href="https://github.com/nickle-fang">Xianze Fang</a>, <a href="https://g-1nonly.github.io/">Jingnan Gao</a>, Qiyuan Feng, <strong>Jiayin Zhu</strong>, <a href="https://unoc-727.github.io/">Yunuo Chen</a>, <a href="https://scholar.google.com/citations?user=g5XimOcAAAAJ&amp;hl=zh-CN">Jiangjing Lyu</a>, <a href="https://daodaofr.github.io/">Yichao Yan</a>
-    </p>
-    <p>
-      arXiv preprint, 2026.
-    </p>
-    <p>
-      <a href="https://seven7sun.github.io/TopoRefine/">Website</a>
-       /
-      <a href="https://arxiv.org/abs/2612.05606">Paper</a>
-    </p>
-  </div>
-</div>
-
-<div class="publication_div">
-  <img src="../images/vpg-teaser.png" alt="VPG Teaser" width="30%" >
-  <div>
-    <p><strong>
-      VPG: Visual Prefix Guidance for Autoregressive Image and Video Generation
-    </strong></p>
-    <p>
-      <a href="https://lil-shake.github.io/">Xinyao Liao</a>, <a href="https://qy-h00.github.io/">Qiyuan He</a>, <a href="https://yl3800.github.io/">Yicong Li</a>, <strong>Jiayin Zhu</strong>, <a href="https://scholar.google.com/citations?user=rT3hqdcAAAAJ&hl=en">Xiaoye Qu</a>, <a href="https://www.eric-weiwei.com/">Wei Wei</a>, <a href="https://www.comp.nus.edu.sg/~ayao/">Angela Yao</a>
-    </p>
-    <p>
-      arXiv preprint, 2026.
-    </p>
-    <p>
-      <a href="https://arxiv.org/abs/2605.30317">Paper</a>
     </p>
   </div>
 </div>
